@@ -19,6 +19,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               "try{document.documentElement.classList.toggle('night',localStorage.getItem('cv-theme')==='night')}catch{}",
           }}
         />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2201259254165905"
+          crossOrigin="anonymous"
+        ></script>
       </head>
       <body>{children}</body>
     </html>
