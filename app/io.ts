@@ -47,7 +47,7 @@ export function storage(value?: unknown) {
 }
 export function validate(x: any) {
   const p = blank();
-  if (!x?.info || !x?.rows) throw Error("Choose a CVcraft backup.");
+  if (!x?.info || !x?.rows) throw Error("Choose a CVfoundry backup.");
   const clean = (obj: any, keys: string[]) =>
     build(
       keys,

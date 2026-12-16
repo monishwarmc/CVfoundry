@@ -1,16 +1,16 @@
 import Ad from "./Ad";
 export const metadata = {
-  title: "Resume writing and portfolio publishing guides | CVcraft",
+  title: "Resume writing and portfolio publishing guides | CVfoundry",
 };
 export default function Guide() {
   return (
     <main className="guide">
-      <a href="/">← Back to CVcraft</a>
+      <a href="/">← Back to CVfoundry</a>
       <h1 style={{ marginTop: 30 }}>
         From a job listing to a finished application
       </h1>
       <p>
-        CVcraft turns a single profile into a resume and a static website. Use
+        CVfoundry turns a single profile into a resume and a static website. Use
         this checklist to decide what belongs in each one.
       </p>
       <h2>Build a master profile</h2>

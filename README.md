@@ -1,4 +1,4 @@
-# CVcraft
+# CVfoundry
 
 A static Next.js profile, resume and portfolio editor. This release uses no database server, paid AI, cloud uploads or account system. The browser stores work in IndexedDB for the current origin. Moving from localhost to another address requires a JSON profile backup and restore. Backups exclude saved resume versions, the job description and layout settings.
 
@@ -8,7 +8,7 @@ Explore starts with sample designs. The gallery includes 12 single-column resume
 
 Use Paste resume for plain text. File selection is available for optional JPEG and PNG photos and restoring a JSON profile backup. Photos are centre-cropped. Use separate checkboxes to show them in resumes or websites. The resume photo starts disabled. Site exports also have contact visibility controls. The entire ZIP is public once hosted. Review the text of every field before sharing. The ATS checker was removed. Optional job tailoring uses local keyword ranking. The 12 featured templates show a portrait or an initials badge.
 
-The 3D gallery uses Three.js geometry, generated wood, fabric, stone and plaster maps, metallic surfaces and shadows. Drag to orbit, use the zoom buttons or reset and select a chapter to reach a section. Each chapter groups all entries in a section. Scroll inside the text to read longer lists. Scroll over the model or use arrow keys to change sections. Hi-Fi and Alpine add a listening room and a mountain retreat. Prism and Pressroom add two new 2D layouts. Customize motion, typography and section order under Portfolios. Text view or disabled WebGL displays the same information as conventional HTML. Wall-based scenes limit the viewing angle.  Keep cover.jpg, scene.js and the Three.js license together with index.html.
+The 3D gallery uses Three.js geometry, generated wood, fabric, stone and plaster maps, metallic surfaces and shadows. Drag to orbit, use the zoom buttons or reset and select a chapter to reach a section. Each chapter groups all entries in a section. Scroll inside the text to read longer lists. Scroll over the model or use arrow keys to change sections. Hi-Fi and Alpine add a listening room and a mountain retreat. Prism and Pressroom add two new 2D layouts. Customize motion, typography and section order under Portfolios. Text view or disabled WebGL displays the same information as conventional HTML. Wall-based scenes limit the viewing angle. Keep cover.jpg, scene.js and the Three.js license together with index.html.
 
 ## Try it locally
 
@@ -51,7 +51,6 @@ Use the moon button for the editor theme. Choose Dark portfolio separately in th
 - PDF and DOCX are generated separately from the continuous preview. Fonts, spacing and pagination differ. PDF uses bundled Roboto. Check glyphs and line breaks for non-Latin text.
 - Portfolios are self-contained templates. The 3D scenes have full-window exhibits and interactive camera controls, with a text view available. Three scenes support first-person walking inside a bounded exhibit area. Assets are stylized procedural models with no talking avatar. Hosting the downloaded portfolio is a separate action.
 - Clearing browser data can erase work. JSON backups, documents and ZIPs contain personal details. The user controls downloaded copies and hosting. Check visible details before sharing. No cloud sync, subscriptions, AI calls or automatic job applications are included.
-
 
 ## Sample assets
 

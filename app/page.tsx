@@ -604,7 +604,7 @@ export default function Studio() {
     <section className="discover">
       <div className="hero">
         <div>
-          <strong>CVcraft &nbsp; / &nbsp; DESIGN STUDIO</strong>
+          <strong>CVfoundry &nbsp; / &nbsp; DESIGN STUDIO</strong>
           <h1>
             One profile.
             <br />
@@ -736,7 +736,7 @@ export default function Studio() {
                 />
               </svg>
             </span>
-            CVcraft
+            CVfoundry
           </button>
           <nav>
             <button
@@ -1436,7 +1436,7 @@ export default function Studio() {
       <input
         hidden
         ref={restore}
-        aria-label="Restore a CVcraft JSON backup"
+        aria-label="Restore a CVfoundry JSON backup"
         type="file"
         accept=".json"
         onChange={(e) => {
@@ -1515,7 +1515,7 @@ export default function Studio() {
                       new Blob([JSON.stringify(p)], {
                         type: "application/json",
                       }),
-                      "cvcraft-profile.json",
+                      "cvfoundry-profile.json",
                     )
                   }
                 >

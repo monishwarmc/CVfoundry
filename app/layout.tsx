@@ -5,7 +5,7 @@ export const metadata = {
   other: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID
     ? { "google-adsense-account": process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID }
     : {},
-  title: "CVcraft — Free resume & portfolio studio",
+  title: "CVfoundry — Free resume & portfolio studio",
   description:
     "Turn one private profile into a customised resume or a standalone portfolio. No signup. Export PDF, Word and website files.",
 };

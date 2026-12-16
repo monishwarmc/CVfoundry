@@ -4,7 +4,7 @@ import Creative from "../Creative";
 import { design } from "../model";
 import Ad from "../guides/Ad";
 export const metadata = {
-  title: "Twenty-four resume examples and portfolio layouts | CVcraft",
+  title: "Twenty-four resume examples and portfolio layouts | CVfoundry",
 };
 const notes = [
   "A centred contact block and traditional type work best with short links. Put your most recent role first and use a consistent month and year format.",

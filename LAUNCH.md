@@ -1,4 +1,4 @@
-# CVcraft v5 release guide
+# CVfoundry v5 release guide
 
 ## Choose a deployment
 
@@ -35,15 +35,15 @@ The editor, downloadable files and exported websites contain no ad units. Two re
 5. Have the provider's confirmed advertising permission callback run the following code only where consent and other applicable requirements allow ads.
 
 ```js
-window.cvcraftAdsAllowed = true
-window.dispatchEvent(new Event("cvcraft:ads-granted"))
+window.cvcraftAdsAllowed = true;
+window.dispatchEvent(new Event("cvcraft:ads-granted"));
 ```
 
 After the provider saves a withdrawal, clear the permission and notify the page. The ad component reloads to remove active scripts. Do not regrant permission on reload unless confirmed by the provider.
 
 ```js
-window.cvcraftAdsAllowed = false
-window.dispatchEvent(new Event("cvcraft:ads-revoked"))
+window.cvcraftAdsAllowed = false;
+window.dispatchEvent(new Event("cvcraft:ads-revoked"));
 ```
 
 6. Set NEXT_PUBLIC_ADS_ENABLED=true and rebuild with all settings in place. Check network requests with consent refused and granted. Without a permission callback, ads stay off. Do not simulate consent in production or click your own ads. Review site approval and policy notices in your account. Revenue and approval are not guaranteed.
