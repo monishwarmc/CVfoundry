@@ -1,0 +1,36 @@
+{
+  "name": "cvcraft",
+  "version": "5.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-strip-types tests/model.mjs",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "prebuild": "node prepare.cjs",
+    "predev": "node prepare.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "docx": "^9.17.0",
+    "esbuild": "^0.28.2",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.93.0",
+    "next": "^16.5.2",
+    "pdfmake": "^0.2.20",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}

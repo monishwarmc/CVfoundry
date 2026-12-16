@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
+public/ocr/
+public/ads.txt
+public/*.js
+public/*.mjs
+public/THREE-LICENSE.txt
