@@ -1,11 +1,11 @@
+import {Links,Trust} from "../links";import {meta} from "../seo";
 import Ad from "./Ad";
-export const metadata = {
-  title: "Resume writing and portfolio publishing guides | CVfoundry",
-};
+export const metadata=meta("/guides/","Resume writing and portfolio publishing","Plan a master profile, check reading order, export a resume and publish a static portfolio.");
+
 export default function Guide() {
   return (
     <main className="guide">
-      <a href="/">← Back to CVfoundry</a>
+      <Links/>
       <h1 style={{ marginTop: 30 }}>
         From a job listing to a finished application
       </h1>
@@ -122,6 +122,6 @@ export default function Guide() {
           Contact support
         </a>
       )}
-    </main>
+    <Trust/></main>
   );
 }

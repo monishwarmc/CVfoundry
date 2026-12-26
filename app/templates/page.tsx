@@ -1,11 +1,9 @@
-import { themes, sites, sample, order } from "../model";
-import { accents, blocks } from "../io";
-import Creative from "../Creative";
-import { design } from "../model";
+import Preview from "./Preview";import {urlFor} from "./catalog";
+import {Links,Trust} from "../links";import {meta} from "../seo";
+import {themes,sites} from "../model";
 import Ad from "../guides/Ad";
-export const metadata = {
-  title: "Twenty-four resume examples and portfolio layouts | CVfoundry",
-};
+export const metadata=meta("/templates/","Compare 24 resumes and 32 portfolio designs","Preview layouts and compare practical writing examples for photo resumes, text resumes, 2D sites and 3D worlds.");
+
 const notes = [
   "A centred contact block and traditional type work best with short links. Put your most recent role first and use a consistent month and year format.",
   "A strong left edge makes this layout easy to scan. Lead with impact, then explain what you did and who benefited.",
@@ -33,11 +31,11 @@ const notes = [
   "Fashion \u00b7 reversed masthead and bold colour bands",
 ];
 export default function Templates() {
-  const data = sample();
-  data.info.Photo = "/demo.png";
+
+
   return (
     <main className="guide" style={{ maxWidth: 1100 }}>
-      <a href="/">← Back to the editor</a>
+      <Links/>
       <h1 style={{ marginTop: 30 }}>Find your resume style</h1>
       <p>
         Compare the same fictional designer’s profile across twenty-four
@@ -48,43 +46,10 @@ export default function Templates() {
         <div key={g}>
           <div className="gallery">
             {themes.slice(g * 3, g * 3 + 3).map((x, j) => {
-              const t = g * 3 + j,
-                key = t === 4 ? "Skills" : t === 5 ? "Education" : "Experience";
-              return (
+              const t=g*3+j;return (
                 <div key={x}>
                   <h2>{x}</h2>
-                  <div className="mat">
-                    <article
-                      className={"paper t" + t}
-                      style={
-                        {
-                          "--accent": accents[t],
-                          "--size": "1.85cqw",
-                          minHeight: "141cqw",
-                        } as React.CSSProperties
-                      }
-                    >
-                      {t >= 12 ? (
-                        <Creative
-                          p={data}
-                          keys={order}
-                          settings={{ ...design, resumePhoto: true }}
-                          theme={t}
-                          color={accents[t]}
-                        />
-                      ) : (
-                        blocks(data, [
-                          key,
-                          ...order.filter((q) => q !== key),
-                        ]).map(({ s, type }, i) => (
-                          <div key={i} className={type}>
-                            {s}
-                          </div>
-                        ))
-                      )}
-                    </article>
-                  </div>
-                  <p>{notes[t]}</p>
+                  <Preview t={t}/><a href={urlFor(t)}>Read the {x} example</a><p>{notes[t]}</p>
                   <a href={"/?resume=" + t}>Try {x} →</a>
                 </div>
               );
@@ -103,7 +68,7 @@ export default function Templates() {
       ))}
       <h2>Choose a website to go with your resume</h2>
       {sites.map((s, j) => (
-        <p key={j}>
+        <p key={j}><a href={urlFor(j+24)}>{s} case study</a> ·
           <a href={"/?portfolio=" + j}>{s} →</a>{" "}
           {
             [
@@ -144,6 +109,6 @@ export default function Templates() {
         </p>
       ))}
       <a href="/guides/">Read the publishing guide and privacy information →</a>
-    </main>
+    <Trust/></main>
   );
 }

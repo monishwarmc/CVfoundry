@@ -1,7 +1,9 @@
+import {host} from "./seo";
 import "./style.css";
 import "@fontsource-variable/plus-jakarta-sans/index.css";
 import "@fontsource/ibm-plex-mono/latin-500.css";
 export const metadata = {
+  metadataBase:new URL(host),alternates:{canonical:host+"/"},
   other: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID
     ? { "google-adsense-account": process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID }
     : {},
@@ -19,11 +21,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               "try{document.documentElement.classList.toggle('night',localStorage.getItem('cv-theme')==='night')}catch{}",
           }}
         />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2201259254165905"
-          crossOrigin="anonymous"
-        ></script>
       </head>
       <body>{children}</body>
     </html>

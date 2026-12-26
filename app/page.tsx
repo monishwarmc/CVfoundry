@@ -642,13 +642,14 @@ export default function Studio() {
           <span>Meridian · Walk through the gallery ↗</span>
         </button>
       </div>
+      <div className="paths"><a href="/templates/">Compare all designs →</a><a href="/career/">Career guides →</a><a href="/tools/">Free career tools →</a></div>
       <div className="bar">
         <h2>Explore templates</h2>
         <div className="inline">
           {["3D", "2D", "Resumes"].map((x) => (
             <button
               key={x}
-              className={filter === x ? "selected" : ""}
+              aria-pressed={filter===x} className={filter === x ? "selected" : ""}
               onClick={() => show(x)}
             >
               {x} · {x === "3D" ? 12 : x === "2D" ? 20 : 24}
@@ -725,7 +726,7 @@ export default function Studio() {
 
   return (
     <>
-      <header className="top">
+      <a className="skip" href="#studio">Skip to studio</a><header className="top">
         <div className="wrap nav">
           <button className="brand" onClick={() => go(4)}>
             <span className="logo">
@@ -776,7 +777,7 @@ export default function Studio() {
           </div>
         </div>
       </header>
-      <main className="wrap">
+      <main id="studio" className="wrap">
         {page === 4 ? (
           discover
         ) : (
@@ -1427,10 +1428,11 @@ export default function Studio() {
             </div>
           </div>
         ) : null}
-        <footer className="bar">
+        {page===4 && <section className="lesson"><strong>WRITING LAB　/　01</strong><h2>What did you catch?</h2><p>“Helped with stock reports” leaves the reader guessing. Try naming the check you ran and who used it.</p><blockquote>Matched dispatch notes to warehouse scans and flagged duplicate shipment IDs for the stock team before Friday’s count.</blockquote><a href="/tools/#bullet">Draft your own example →</a></section>}
+        <footer className="paths">
           <a href="/templates/">Template gallery</a>
           <a href="/guides/">Resume & portfolio guides</a>
-          <a href="/guides/#privacy">Privacy & help</a>
+          <a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a>
         </footer>
       </main>
       <input
